@@ -1,0 +1,67 @@
+body {
+    background-color: #f9f4f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #333;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+input[type="text"], select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+button[type="submit"] {
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(110, 142, 251, 0.4);
+}
+button[type="submit"] {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+/* When a user hovers over the button, it gently lifts up */
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(110, 142, 251, 0.6);
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+header h1 {
+    animation: fadeIn 1s ease-out;
+}
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    /* Make your navigation items stack vertically on tiny screens */
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
