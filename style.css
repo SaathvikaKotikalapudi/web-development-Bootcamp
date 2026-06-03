@@ -65,3 +65,23 @@ header h1 {
         gap: 10px;
     }
 }
+/* The dark theme styles */
+body.dark-theme {
+    background-color: #1e1e24 !important;
+    color: #f4f4f9 !important;
+}
+
+/* Force sections, forms, and tables to change colors too */
+body.dark-theme section, 
+body.dark-theme form, 
+body.dark-theme table, 
+body.dark-theme tr, 
+body.dark-theme td {
+    background-color: #2a2a35 !important;
+    color: #ffffff !important;
+    border-color: #444455 !important;
+}
+
+body.dark-theme nav {
+    background-color: #111115 !important;
+}
